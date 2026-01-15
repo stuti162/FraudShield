@@ -1,0 +1,52 @@
+.confusion-matrix {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.matrix-grid {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  gap: 4px;
+}
+
+.matrix-header {
+  font-weight: 600;
+  padding: 0.75rem;
+  text-align: center;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+.matrix-label {
+  font-weight: 500;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+.matrix-cell {
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.matrix-cell.tn { background: rgba(34, 197, 94, 0.2); }
+.matrix-cell.fp { background: rgba(249, 115, 22, 0.2); }
+.matrix-cell.fn { background: rgba(239, 68, 68, 0.2); }
+.matrix-cell.tp { background: rgba(59, 130, 246, 0.2); }
+
+.cell-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.cell-percent {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}

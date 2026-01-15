@@ -1,0 +1,66 @@
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+.npm
+
+# Build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+coverage.xml
+
+# ML Models
+*.pkl
+*.h5
+*.pt
+*.onnx
+models/trained/*.pkl
+
+# Data
+*.csv
+*.json
+!package.json
+!package-lock.json
+datasets/*.csv
+!datasets/sample_generator.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Jupyter
+.ipynb_checkpoints/
